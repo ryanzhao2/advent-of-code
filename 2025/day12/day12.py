@@ -19,25 +19,17 @@ def solve():
     for line in data.splitlines():
         line = line.strip()
         if len(line) > 4:
-            grid = line.split(' ') 
+            grid = line.split(' ')
             w, l = int(grid[0][0:2]), int(grid[0][3:-1])
             size = w * l
             curr = 0
             vals = grid[1:]
             for v in range(len(vals)):
                 curr += slots[v] * int(vals[v])
-                
+
             if curr < size:
                 ans += 1
-            
-            
     print(ans)
-            
-
-            
-
-            
-
 
 if __name__ == '__main__':
     solve()
